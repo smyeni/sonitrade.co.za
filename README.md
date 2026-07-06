@@ -1,2 +1,2 @@
 # sonitrade.co.za
-We identify and commercialize business value across market sectors
+We identify and commercialize business value opportunities across market sectors
